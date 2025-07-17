@@ -15,7 +15,7 @@
 
 
 
-Self-taught Developer with 6+ years of expertise in building scalable SaaS products and B2B solutions. Specialize in transforming innovative designs into high-performance web applications that drive business growth and set industry
+Self-taught Developer with 7+ years of expertise in building scalable SaaS products and B2B solutions. Specialize in transforming innovative designs into high-performance web applications that drive business growth and set industry
 standards
 
 - 💜 Kind people are my kinda people
