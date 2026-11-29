@@ -6,7 +6,6 @@
 </p>
 
 <p align="center">
-  <a href="https://faisal-dev.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-faisal--dev.vercel.app-111111?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
   <a href="https://www.linkedin.com/in/react-dev/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:tariqfaisal649@gmail.com"><img src="https://img.shields.io/badge/Email-Get%20in%20touch-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
@@ -21,7 +20,7 @@ I'm a self-taught front-end developer with **7+ years** of experience shipping p
 - ⚛️ Day to day: **React, Next.js, TypeScript and Tailwind CSS**, plus **Node.js** APIs when a project needs a back end
 - ♿ Focused on performance, accessibility and clean, scalable component architecture
 - 🌱 Currently exploring 3D on the web with Three.js
-- ✍️ Writing about front-end development on [my website](https://faisal-dev.vercel.app/)
+- ✍️ Writing about front-end development and the things I learn along the way
 
 ### 🛠️ Tech stack
 
@@ -42,7 +41,7 @@ I'm a self-taught front-end developer with **7+ years** of experience shipping p
 | Project | What it is | Built with |
 | --- | --- | --- |
 | [**next-clean**](https://github.com/BinarySenseiii/next-clean) | A production-ready Next.js starter template with ESLint, Tailwind CSS and tested hooks, so new apps start from a clean foundation. | Next.js 15 · TypeScript · Tailwind CSS |
-| [**personal-website**](https://github.com/BinarySenseiii/personal-website) | My open-source portfolio and blog, with MDX-powered posts and smooth animations. [Live site →](https://faisal-dev.vercel.app/) | Next.js · TypeScript · Tailwind CSS · shadcn/ui · MDX |
+| [**personal-website**](https://github.com/BinarySenseiii/personal-website) | My open-source portfolio and blog, with MDX-powered posts and smooth animations. | Next.js · TypeScript · Tailwind CSS · shadcn/ui · MDX |
 
 ### 🤝 Let's work together
 
