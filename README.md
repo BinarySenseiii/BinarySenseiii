@@ -6,8 +6,8 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/react-dev/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:tariqfaisal649@gmail.com"><img src="https://img.shields.io/badge/Email-Get%20in%20touch-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://www.linkedin.com/in/faisal-tariq1/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:faisaltariq0077@gmail.com"><img src="https://img.shields.io/badge/Email-Get%20in%20touch-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
 ---
@@ -45,4 +45,4 @@ I'm a self-taught front-end developer with **7+ years** of experience shipping p
 
 ### 🤝 Let's work together
 
-I'm open to freelance projects and new opportunities. The quickest way to reach me is by [email](mailto:tariqfaisal649@gmail.com) or on [LinkedIn](https://www.linkedin.com/in/react-dev/).
+I'm open to freelance projects and new opportunities. The quickest way to reach me is by [email](mailto:faisaltariq0077@gmail.com) or on [LinkedIn](https://www.linkedin.com/in/faisal-tariq1/).
