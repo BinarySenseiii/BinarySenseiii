@@ -40,6 +40,7 @@ I'm a self-taught front-end developer with **7+ years** of experience shipping p
 
 | Project | What it is | Built with |
 | --- | --- | --- |
+| [**Gatefold**](https://github.com/BinarySenseiii/gatefold) | An open-source music and podcast player drawn as one folded sheet: rooms where friends hear the same second, playlists from a sentence, DJ mode, transcripts that follow along and a year in music to share. [Live site](https://gatefold-iota.vercel.app) | Next.js 16 · React 19 · TypeScript · Tailwind CSS · Supabase · Prisma |
 | [**Houselights**](https://github.com/BinarySenseiii/Houselights) | Movie nights with friends: plan a night, vote on the film, then watch together in sync with live chat, an AI film assistant and multiplayer Ludo. [Live site](https://houselights-kappa.vercel.app) | Next.js 16 · React 19 · TypeScript · Tailwind CSS · Firebase |
 | [**next-clean**](https://github.com/BinarySenseiii/next-clean) | A production-ready Next.js starter template with ESLint, Tailwind CSS and tested hooks, so new apps start from a clean foundation. | Next.js 15 · TypeScript · Tailwind CSS |
 | [**personal-website**](https://github.com/BinarySenseiii/personal-website) | My open-source portfolio and blog, with MDX-powered posts and smooth animations. | Next.js · TypeScript · Tailwind CSS · shadcn/ui · MDX |
