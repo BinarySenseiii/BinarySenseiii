@@ -15,7 +15,7 @@
 
 ### 👨‍💻 About me
 
-I'm a self-taught lead frontend engineer with **7+ years** of experience shipping production front-ends for SaaS platforms, B2B tools and real-time products. I enjoy turning good design into fast, maintainable interfaces, and I care about building a web that works for everyone.
+I'm a lead frontend engineer with **7+ years** of experience shipping production front-ends for SaaS platforms, B2B tools and real-time products. I enjoy turning good design into fast, maintainable interfaces, and I care about building a web that works for everyone.
 
 - 💼 Open to remote work and relocation
 - ⚛️ Day to day: **React, Next.js, TypeScript and Tailwind CSS**, plus **Node.js** APIs when a project needs a back end
